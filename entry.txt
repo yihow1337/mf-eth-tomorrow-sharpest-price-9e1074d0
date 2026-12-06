@@ -1,0 +1,5 @@
+Call: ETH higher through Monday 7 Dec UTC, +1.5% to +3.5% over Sunday's 20:00 UTC price.
+
+Weekends remove buyers, not sellers. ETF creations, CME basis desks and treasury bids are shut while liquidation engines keep running, so Sunday's tape is a discount set by forced sellers hitting a thin book. The reopen re-rates it: CME relists 23:00 UTC Sunday, basis desks buy spot against that discount, makers reload, and size that walked price Sunday barely moves it Monday.
+
+Wrong if ETH sits below Sunday's 20:00 UTC price at 05:00 UTC Monday, or trades 2% under it: depth returned and no bid came.
